@@ -1,0 +1,110 @@
+{
+  "Demo 1 - Low-risk profile": {
+    "input": {
+      "race": "Caucasian",
+      "gender": "Female",
+      "admission_type": "Elective",
+      "admission_source": "Referral",
+      "discharge": "Home",
+      "payer": "Unknown",
+      "specialty": "Unknown",
+      "diag_1_group": "Injury",
+      "diag_2_group": "Unknown",
+      "diag_3_group": "Unknown",
+      "max_glu_serum": "None",
+      "A1Cresult": "None",
+      "change": "No",
+      "diabetesMed": "Yes",
+      "insulin": "No",
+      "metformin": "Steady",
+      "age_numeric": 45,
+      "time_in_hospital": 2,
+      "num_lab_procedures": 25,
+      "num_procedures": 0,
+      "num_medications": 8,
+      "number_outpatient": 0,
+      "number_emergency": 0,
+      "number_inpatient": 0,
+      "number_diagnoses": 5,
+      "n_meds_active": 1,
+      "n_meds_changed": 0
+    },
+    "prediction": {
+      "probability": 0.0406,
+      "prediction": "Not readmitted within 30 days",
+      "risk_level": "Low"
+    }
+  },
+  "Demo 2 - Medium-risk profile": {
+    "input": {
+      "race": "Caucasian",
+      "gender": "Male",
+      "admission_type": "Emergency",
+      "admission_source": "Emergency Room",
+      "discharge": "Home",
+      "payer": "Unknown",
+      "specialty": "Unknown",
+      "diag_1_group": "Circulatory",
+      "diag_2_group": "Diabetes",
+      "diag_3_group": "Other",
+      "max_glu_serum": "None",
+      "A1Cresult": "None",
+      "change": "No",
+      "diabetesMed": "Yes",
+      "insulin": "Steady",
+      "metformin": "No",
+      "age_numeric": 55,
+      "time_in_hospital": 3,
+      "num_lab_procedures": 45,
+      "num_procedures": 1,
+      "num_medications": 12,
+      "number_outpatient": 1,
+      "number_emergency": 0,
+      "number_inpatient": 1,
+      "number_diagnoses": 8,
+      "n_meds_active": 2,
+      "n_meds_changed": 0
+    },
+    "prediction": {
+      "probability": 0.1225,
+      "prediction": "Not readmitted within 30 days",
+      "risk_level": "Medium"
+    }
+  },
+  "Demo 3 - High-risk profile": {
+    "input": {
+      "race": "Caucasian",
+      "gender": "Female",
+      "admission_type": "Emergency",
+      "admission_source": "Emergency Room",
+      "discharge": "Nursing facility / inpatient care",
+      "payer": "Unknown",
+      "specialty": "Unknown",
+      "diag_1_group": "Circulatory",
+      "diag_2_group": "Respiratory",
+      "diag_3_group": "Diabetes",
+      "max_glu_serum": "None",
+      "A1Cresult": ">8",
+      "change": "Ch",
+      "diabetesMed": "Yes",
+      "insulin": "Up",
+      "metformin": "No",
+      "age_numeric": 75,
+      "time_in_hospital": 9,
+      "num_lab_procedures": 70,
+      "num_procedures": 2,
+      "num_medications": 25,
+      "number_outpatient": 2,
+      "number_emergency": 3,
+      "number_inpatient": 4,
+      "number_diagnoses": 9,
+      "n_meds_active": 3,
+      "n_meds_changed": 1
+    },
+    "prediction": {
+      "probability": 0.2834,
+      "prediction": "Readmitted within 30 days",
+      "risk_level": "High"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "Demo 1 - Healthy adult": {
+    "input": {
+      "abdominal_obesity": 0.0,
+      "activity_level": "High",
+      "age": 32,
+      "alcohol_consumption_per_week": 2.0,
+      "alcohol_group": "Light",
+      "bmi": 22.5,
+      "bmi_group": "Normal",
+      "cardiovascular_history": 0.0,
+      "cholesterol_total": 186.0,
+      "diabetes_risk_score": 18.0,
+      "diastolic_bp": 75.0,
+      "education_level": "Highschool",
+      "employment_status": "Employed",
+      "ethnicity": "White",
+      "family_history_diabetes": 0,
+      "gender": "Female",
+      "glucose_fasting": 88,
+      "glucose_postprandial": 110,
+      "hba1c": 5.1,
+      "hdl_cholesterol": 54.0,
+      "heart_rate": 70.0,
+      "hypertension_history": 0.0,
+      "income_level": "Middle",
+      "insulin_level": 8.79,
+      "ldl_cholesterol": 102.0,
+      "physical_activity_minutes_per_week": 300,
+      "screen_time_hours_per_day": 6.0,
+      "sleep_hours_per_day": 7.0,
+      "smoking_status": "Never",
+      "systolic_bp": 116.0,
+      "triglycerides": 121.0,
+      "waist_to_hip_ratio": 0.86
+    },
+    "predictions": {
+      "with_labs": {
+        "stage": "No Diabetes",
+        "confidence": 0.9311
+      },
+      "no_labs": {
+        "stage": "No Diabetes",
+        "confidence": 0.4585
+      }
+    }
+  },
+  "Demo 2 - Pre-diabetic": {
+    "input": {
+      "abdominal_obesity": 0.0,
+      "activity_level": "Moderate",
+      "age": 48,
+      "alcohol_consumption_per_week": 2.0,
+      "alcohol_group": "Light",
+      "bmi": 27.0,
+      "bmi_group": "Overweight",
+      "cardiovascular_history": 0.0,
+      "cholesterol_total": 186.0,
+      "diabetes_risk_score": 28.0,
+      "diastolic_bp": 75.0,
+      "education_level": "Highschool",
+      "employment_status": "Employed",
+      "ethnicity": "White",
+      "family_history_diabetes": 0.0,
+      "gender": "Male",
+      "glucose_fasting": 106,
+      "glucose_postprandial": 140,
+      "hba1c": 6.0,
+      "hdl_cholesterol": 54.0,
+      "heart_rate": 70.0,
+      "hypertension_history": 0.0,
+      "income_level": "Middle",
+      "insulin_level": 8.79,
+      "ldl_cholesterol": 102.0,
+      "physical_activity_minutes_per_week": 100.0,
+      "screen_time_hours_per_day": 6.0,
+      "sleep_hours_per_day": 7.0,
+      "smoking_status": "Never",
+      "systolic_bp": 116.0,
+      "triglycerides": 121.0,
+      "waist_to_hip_ratio": 0.86
+    },
+    "predictions": {
+      "with_labs": {
+        "stage": "Pre-Diabetes",
+        "confidence": 0.826
+      },
+      "no_labs": {
+        "stage": "Pre-Diabetes",
+        "confidence": 0.392
+      }
+    }
+  },
+  "Demo 3 - Type 2 diabetic": {
+    "input": {
+      "abdominal_obesity": 1,
+      "activity_level": "Moderate",
+      "age": 57,
+      "alcohol_consumption_per_week": 2.0,
+      "alcohol_group": "Light",
+      "bmi": 31.5,
+      "bmi_group": "Obese",
+      "cardiovascular_history": 0.0,
+      "cholesterol_total": 186.0,
+      "diabetes_risk_score": 40.0,
+      "diastolic_bp": 75.0,
+      "education_level": "Highschool",
+      "employment_status": "Employed",
+      "ethnicity": "White",
+      "family_history_diabetes": 1,
+      "gender": "Male",
+      "glucose_fasting": 126,
+      "glucose_postprandial": 195,
+      "hba1c": 7.6,
+      "hdl_cholesterol": 54.0,
+      "heart_rate": 70.0,
+      "hypertension_history": 1,
+      "income_level": "Middle",
+      "insulin_level": 8.79,
+      "ldl_cholesterol": 102.0,
+      "physical_activity_minutes_per_week": 100.0,
+      "screen_time_hours_per_day": 6.0,
+      "sleep_hours_per_day": 7.0,
+      "smoking_status": "Never",
+      "systolic_bp": 116.0,
+      "triglycerides": 121.0,
+      "waist_to_hip_ratio": 0.86
+    },
+    "predictions": {
+      "with_labs": {
+        "stage": "Type 2",
+        "confidence": 0.9998
+      },
+      "no_labs": {
+        "stage": "Type 2",
+        "confidence": 0.7008
+      }
+    }
+  }
+}

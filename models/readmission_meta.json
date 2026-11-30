@@ -1,0 +1,353 @@
+{
+  "task": "readmission within 30 days (binary classification)",
+  "model_name": "HistGradientBoosting (deeper)",
+  "positive_label": "Readmitted within 30 days",
+  "threshold": 0.13584061872061015,
+  "risk_bands": {
+    "low_below": 0.11399198160041223,
+    "high_from": 0.13584061872061015
+  },
+  "features": [
+    "race",
+    "gender",
+    "admission_type",
+    "admission_source",
+    "discharge",
+    "payer",
+    "specialty",
+    "diag_1_group",
+    "diag_2_group",
+    "diag_3_group",
+    "max_glu_serum",
+    "A1Cresult",
+    "change",
+    "diabetesMed",
+    "insulin",
+    "metformin",
+    "age_numeric",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "n_meds_active",
+    "n_meds_changed"
+  ],
+  "categorical_features": [
+    "race",
+    "gender",
+    "admission_type",
+    "admission_source",
+    "discharge",
+    "payer",
+    "specialty",
+    "diag_1_group",
+    "diag_2_group",
+    "diag_3_group",
+    "max_glu_serum",
+    "A1Cresult",
+    "change",
+    "diabetesMed",
+    "insulin",
+    "metformin"
+  ],
+  "numeric_features": [
+    "age_numeric",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "n_meds_active",
+    "n_meds_changed"
+  ],
+  "categorical_options": {
+    "race": [
+      "AfricanAmerican",
+      "Asian",
+      "Caucasian",
+      "Hispanic",
+      "Other",
+      "Unknown"
+    ],
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "admission_type": [
+      "Elective",
+      "Emergency",
+      "Trauma Center",
+      "Unknown",
+      "Urgent"
+    ],
+    "admission_source": [
+      "Emergency Room",
+      "Other/Unknown",
+      "Referral",
+      "Transfer from another facility"
+    ],
+    "discharge": [
+      "Home",
+      "Home with health service",
+      "Left against medical advice",
+      "Nursing facility / inpatient care",
+      "Other hospital / rehab",
+      "Other/Unknown"
+    ],
+    "payer": [
+      "BC",
+      "CM",
+      "CP",
+      "DM",
+      "HM",
+      "MC",
+      "MD",
+      "OG",
+      "Other",
+      "PO",
+      "SP",
+      "UN",
+      "Unknown"
+    ],
+    "specialty": [
+      "Cardiology",
+      "Emergency/Trauma",
+      "Family/GeneralPractice",
+      "Gastroenterology",
+      "InternalMedicine",
+      "Nephrology",
+      "ObstetricsandGynecology",
+      "Orthopedics",
+      "Orthopedics-Reconstructive",
+      "Other",
+      "Psychiatry",
+      "Pulmonology",
+      "Radiologist",
+      "Surgery-Cardiovascular/Thoracic",
+      "Surgery-General",
+      "Surgery-Vascular",
+      "Unknown",
+      "Urology"
+    ],
+    "diag_1_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory",
+      "Unknown"
+    ],
+    "diag_2_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory",
+      "Unknown"
+    ],
+    "diag_3_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory",
+      "Unknown"
+    ],
+    "max_glu_serum": [
+      ">200",
+      ">300",
+      "None",
+      "Norm"
+    ],
+    "A1Cresult": [
+      ">7",
+      ">8",
+      "None",
+      "Norm"
+    ],
+    "change": [
+      "Ch",
+      "No"
+    ],
+    "diabetesMed": [
+      "No",
+      "Yes"
+    ],
+    "insulin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "metformin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ]
+  },
+  "numeric_ranges": {
+    "age_numeric": {
+      "min": 5.0,
+      "max": 95.0,
+      "median": 65.0
+    },
+    "time_in_hospital": {
+      "min": 1.0,
+      "max": 14.0,
+      "median": 4.0
+    },
+    "num_lab_procedures": {
+      "min": 1.0,
+      "max": 132.0,
+      "median": 44.0
+    },
+    "num_procedures": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 1.0
+    },
+    "num_medications": {
+      "min": 1.0,
+      "max": 81.0,
+      "median": 15.0
+    },
+    "number_outpatient": {
+      "min": 0.0,
+      "max": 42.0,
+      "median": 0.0
+    },
+    "number_emergency": {
+      "min": 0.0,
+      "max": 76.0,
+      "median": 0.0
+    },
+    "number_inpatient": {
+      "min": 0.0,
+      "max": 21.0,
+      "median": 0.0
+    },
+    "number_diagnoses": {
+      "min": 1.0,
+      "max": 16.0,
+      "median": 8.0
+    },
+    "n_meds_active": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 1.0
+    },
+    "n_meds_changed": {
+      "min": 0.0,
+      "max": 4.0,
+      "median": 0.0
+    }
+  },
+  "age_midpoints": {
+    "[0-10)": 5,
+    "[10-20)": 15,
+    "[20-30)": 25,
+    "[30-40)": 35,
+    "[40-50)": 45,
+    "[50-60)": 55,
+    "[60-70)": 65,
+    "[70-80)": 75,
+    "[80-90)": 85,
+    "[90-100)": 95
+  },
+  "metrics_test": {
+    "roc_auc": 0.6791540201930715,
+    "pr_auc": 0.23603140664085082,
+    "accuracy": 0.7291761492944925,
+    "precision": 0.20500663758771098,
+    "recall": 0.48172905525846704,
+    "f1": 0.28761473992284153,
+    "baseline_accuracy_always_no": 0.8865119101805492,
+    "baseline_f1": 0.0,
+    "positive_rate": 0.11348808981945077
+  },
+  "cv_table": [
+    {
+      "model": "Logistic Regression",
+      "ROC-AUC": 0.6563,
+      "PR-AUC": 0.2071,
+      "best F1": 0.2698,
+      "seconds": 6.0
+    },
+    {
+      "model": "Random Forest",
+      "ROC-AUC": 0.6668,
+      "PR-AUC": 0.216,
+      "best F1": 0.2804,
+      "seconds": 92.0
+    },
+    {
+      "model": "HistGradientBoosting (shallow)",
+      "ROC-AUC": 0.6655,
+      "PR-AUC": 0.2146,
+      "best F1": 0.2777,
+      "seconds": 9.0
+    },
+    {
+      "model": "HistGradientBoosting (deeper)",
+      "ROC-AUC": 0.6673,
+      "PR-AUC": 0.217,
+      "best F1": 0.2815,
+      "seconds": 11.0
+    },
+    {
+      "model": "Baseline (random guessing)",
+      "ROC-AUC": 0.5,
+      "PR-AUC": 0.114,
+      "best F1": "",
+      "seconds": 0.0
+    }
+  ],
+  "top_features": {
+    "number_inpatient": 0.06447,
+    "discharge": 0.05786,
+    "specialty": 0.00911,
+    "diag_1_group": 0.00832,
+    "diag_3_group": 0.00438,
+    "diabetesMed": 0.0043,
+    "diag_2_group": 0.00418,
+    "A1Cresult": 0.00285,
+    "insulin": 0.00243,
+    "time_in_hospital": 0.00228,
+    "n_meds_active": 0.00213,
+    "age_numeric": 0.002
+  },
+  "n_train": 79567,
+  "n_test": 19773,
+  "risk_band_test_rates": {
+    "Low": 0.0722445960384647,
+    "Medium": 0.12173167595370767,
+    "High": 0.20500663758771098
+  },
+  "risk_band_test_counts": {
+    "Low": 12167,
+    "Medium": 2333,
+    "High": 5273
+  },
+  "sklearn_version": "1.9.1",
+  "disclaimer": "Estimate from historical 1999-2008 US hospital data for a college project. Not a medical decision tool."
+}

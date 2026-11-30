@@ -1,0 +1,325 @@
+{
+  "task": "diabetes_stage (5-class classification)",
+  "classes": [
+    "Gestational",
+    "No Diabetes",
+    "Pre-Diabetes",
+    "Type 1",
+    "Type 2"
+  ],
+  "baseline": {
+    "accuracy": 0.59775,
+    "macro_f1": 0.14964794241902674
+  },
+  "versions": {
+    "with_labs": {
+      "file": "diabetes_stage_with_labs.joblib",
+      "model_name": "HistGradientBoosting",
+      "tuned": false,
+      "features": [
+        "abdominal_obesity",
+        "activity_level",
+        "age",
+        "alcohol_consumption_per_week",
+        "alcohol_group",
+        "bmi",
+        "bmi_group",
+        "cardiovascular_history",
+        "cholesterol_total",
+        "diabetes_risk_score",
+        "diastolic_bp",
+        "education_level",
+        "employment_status",
+        "ethnicity",
+        "family_history_diabetes",
+        "gender",
+        "glucose_fasting",
+        "glucose_postprandial",
+        "hba1c",
+        "hdl_cholesterol",
+        "heart_rate",
+        "hypertension_history",
+        "income_level",
+        "insulin_level",
+        "ldl_cholesterol",
+        "physical_activity_minutes_per_week",
+        "screen_time_hours_per_day",
+        "sleep_hours_per_day",
+        "smoking_status",
+        "systolic_bp",
+        "triglycerides",
+        "waist_to_hip_ratio"
+      ],
+      "metrics": {
+        "accuracy": 0.91795,
+        "balanced_accuracy": 0.5736242177282019,
+        "macro_f1": 0.5504050016008777,
+        "weighted_f1": 0.9171631458860721,
+        "macro_f1_3_main_classes": 0.9173416693347961,
+        "roc_auc_ovr": 0.9196084679238776,
+        "per_class_f1": {
+          "Gestational": 0.0,
+          "No Diabetes": 0.9160919540229885,
+          "Pre-Diabetes": 0.907160669754186,
+          "Type 1": 0.0,
+          "Type 2": 0.9287723842272139
+        }
+      },
+      "top_features": {
+        "hba1c": 0.29359,
+        "glucose_fasting": 0.16524,
+        "ldl_cholesterol": 0.00058,
+        "cholesterol_total": 0.00055,
+        "diabetes_risk_score": 0.00041,
+        "age": 0.00023,
+        "heart_rate": 0.00018,
+        "physical_activity_minutes_per_week": 0.00016,
+        "hdl_cholesterol": 0.00015,
+        "triglycerides": 0.00014
+      }
+    },
+    "no_labs": {
+      "file": "diabetes_stage_no_labs.joblib",
+      "model_name": "Random Forest",
+      "tuned": false,
+      "features": [
+        "abdominal_obesity",
+        "activity_level",
+        "age",
+        "alcohol_consumption_per_week",
+        "alcohol_group",
+        "bmi",
+        "bmi_group",
+        "cardiovascular_history",
+        "cholesterol_total",
+        "diastolic_bp",
+        "education_level",
+        "employment_status",
+        "ethnicity",
+        "family_history_diabetes",
+        "gender",
+        "hdl_cholesterol",
+        "heart_rate",
+        "hypertension_history",
+        "income_level",
+        "insulin_level",
+        "ldl_cholesterol",
+        "physical_activity_minutes_per_week",
+        "screen_time_hours_per_day",
+        "sleep_hours_per_day",
+        "smoking_status",
+        "systolic_bp",
+        "triglycerides",
+        "waist_to_hip_ratio"
+      ],
+      "metrics": {
+        "accuracy": 0.49875,
+        "balanced_accuracy": 0.26738150871878075,
+        "macro_f1": 0.24868777714140897,
+        "weighted_f1": 0.5181441628637642,
+        "macro_f1_3_main_classes": 0.41447962856901494,
+        "roc_auc_ovr": 0.718218213918878,
+        "per_class_f1": {
+          "Gestational": 0.0,
+          "No Diabetes": 0.23728813559322035,
+          "Pre-Diabetes": 0.36597938144329895,
+          "Type 1": 0.0,
+          "Type 2": 0.6401713686705255
+        }
+      },
+      "top_features": {
+        "family_history_diabetes": 0.02098,
+        "age": 0.01179,
+        "physical_activity_minutes_per_week": 0.0046,
+        "triglycerides": 0.00171,
+        "diastolic_bp": 0.00162,
+        "bmi": 0.00103,
+        "insulin_level": 0.0008,
+        "sleep_hours_per_day": 0.00063,
+        "activity_level": 0.00062,
+        "ethnicity": 0.00051
+      }
+    }
+  },
+  "categorical_options": {
+    "activity_level": [
+      "High",
+      "Low",
+      "Moderate"
+    ],
+    "alcohol_group": [
+      "Heavy",
+      "Light",
+      "Moderate"
+    ],
+    "bmi_group": [
+      "Normal",
+      "Obese",
+      "Overweight",
+      "Underweight"
+    ],
+    "education_level": [
+      "Graduate",
+      "Highschool",
+      "No formal",
+      "Postgraduate"
+    ],
+    "employment_status": [
+      "Employed",
+      "Retired",
+      "Student",
+      "Unemployed"
+    ],
+    "ethnicity": [
+      "Asian",
+      "Black",
+      "Hispanic",
+      "Other",
+      "White"
+    ],
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "income_level": [
+      "High",
+      "Low",
+      "Lower-Middle",
+      "Middle",
+      "Upper-Middle"
+    ],
+    "smoking_status": [
+      "Current",
+      "Former",
+      "Never"
+    ]
+  },
+  "numeric_ranges": {
+    "abdominal_obesity": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "age": {
+      "min": 18.0,
+      "max": 90.0,
+      "median": 50.0
+    },
+    "alcohol_consumption_per_week": {
+      "min": 0.0,
+      "max": 10.0,
+      "median": 2.0
+    },
+    "bmi": {
+      "min": 15.0,
+      "max": 39.2,
+      "median": 25.6
+    },
+    "cardiovascular_history": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "cholesterol_total": {
+      "min": 100.0,
+      "max": 318.0,
+      "median": 186.0
+    },
+    "diabetes_risk_score": {
+      "min": 2.7,
+      "max": 67.2,
+      "median": 29.0
+    },
+    "diastolic_bp": {
+      "min": 50.0,
+      "max": 110.0,
+      "median": 75.0
+    },
+    "family_history_diabetes": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "glucose_fasting": {
+      "min": 60.0,
+      "max": 172.0,
+      "median": 111.0
+    },
+    "glucose_postprandial": {
+      "min": 70.0,
+      "max": 287.0,
+      "median": 160.0
+    },
+    "hba1c": {
+      "min": 4.0,
+      "max": 9.8,
+      "median": 6.52
+    },
+    "hdl_cholesterol": {
+      "min": 20.0,
+      "max": 98.0,
+      "median": 54.0
+    },
+    "heart_rate": {
+      "min": 40.0,
+      "max": 105.0,
+      "median": 70.0
+    },
+    "hypertension_history": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "insulin_level": {
+      "min": 2.0,
+      "max": 32.22,
+      "median": 8.79
+    },
+    "ldl_cholesterol": {
+      "min": 50.0,
+      "max": 263.0,
+      "median": 102.0
+    },
+    "physical_activity_minutes_per_week": {
+      "min": 0.0,
+      "max": 833.0,
+      "median": 100.0
+    },
+    "screen_time_hours_per_day": {
+      "min": 0.5,
+      "max": 16.8,
+      "median": 6.0
+    },
+    "sleep_hours_per_day": {
+      "min": 3.0,
+      "max": 10.0,
+      "median": 7.0
+    },
+    "systolic_bp": {
+      "min": 90.0,
+      "max": 179.0,
+      "median": 116.0
+    },
+    "triglycerides": {
+      "min": 30.0,
+      "max": 344.0,
+      "median": 121.0
+    },
+    "waist_to_hip_ratio": {
+      "min": 0.67,
+      "max": 1.06,
+      "median": 0.86
+    }
+  },
+  "lab_columns": [
+    "hba1c",
+    "glucose_fasting",
+    "glucose_postprandial",
+    "diabetes_risk_score"
+  ],
+  "n_train": 80000,
+  "n_test": 20000,
+  "sklearn_version": "1.9.1",
+  "disclaimer": "Estimate from a synthetic dataset for a college project. Not a medical diagnosis."
+}
